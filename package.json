@@ -1,0 +1,20 @@
+{
+  "name": "blackzone-rp-forum",
+  "version": "1.0.0",
+  "description": "BlackZone RP Game Server Website with Forum and Admin Panel",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["blackzone", "rp", "forum", "game"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sqlite3": "^5.1.6",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3"
+  }
+}
